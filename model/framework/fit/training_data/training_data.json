@@ -5,11 +5,12 @@
   "subtask": "Property calculation or prediction",
   "ml_task": "classification",
   "status": "extracted",
-  "caveat": "7 of the 17 outputs come from one multi-task Chemprop model trained on the ChemFH datasets stored here; the other 10 are published substructure rules. The paper split each dataset 8:1:1 and does not say whether the released model was refitted on all of it.",
+  "caveat": "7 outputs come from one multi-task Chemprop model; the other 10 are published substructure rules. The checkpoint gives 249,736 training rows, from a table that was not found. The 7 stored datasets hold 823,391 rows, so the model was trained on fewer rows than are stored.",
   "licence_note": "ChemFH frequent-hitter datasets (Nucleic Acids Research 2024), held at the article's licence, CC BY-NC 4.0: not for commercial use. Licence values are copied from the October record and are under review.",
   "label_origin": "measured",
   "negatives": "measured",
   "training_subset": "superset",
+  "n_trained": 249736,
   "data_match": "exact",
   "endpoints": [
     {
